@@ -4,7 +4,7 @@ You can either use Vanity-ETH online at [vanity-eth.tk](https://vanity-eth.tk/),
 
 ### Method 1 (easiest) - Download the latest build
 
-The easiest way to download Vanity-ETH is from the following link: [**> Download Vanity-ETH <**](https://github.com/bokub/vanity-eth/archive/refs/heads/monolith.zip)
+The easiest way to download Vanity-ETH is from the following link: [**> Download Vanity-ETH <**](https://github.com/bokub/vanity-eth/archive/refs/heads/offline.zip)
 
 Just unzip the downloaded archive, and open `vanity-eth.html` with your favorite browser.
 
